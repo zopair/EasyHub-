@@ -190,3 +190,7 @@ The EasyHub project code is released under the [MIT License](LICENSE). This lice
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 The repository's MIT license applies to EasyHub project code only. It does not transfer ownership of, or relicense, third-party repositories, dependencies, metadata, or assets returned by GitHub search.
+
+---
+
+**Ownership certificate:** [ZOP-2026-028](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-028) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
